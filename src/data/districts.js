@@ -47,6 +47,7 @@ const raw = [
 ['Baglung',28.27,83.59,'Kalika Bhagawati|Dhorpatan Hunting Reserve|Panchakot'],
 ['Syangja',28.02,83.87,'Sirkot|Sataun|Arjun Chaupari'],
 ['Rupandehi',27.50,83.45,'Lumbini|Siddhababa Temple|Manigram'],
+['Nawalparasi West',27.53,83.67,'Ramgram Stupa|Triveni Dham|Bhulahi wetland'],
 ['Kapilvastu',27.55,83.05,'Tilaurakot|Jagadishpur Reservoir|Kudan'],
 ['Arghakhanchi',27.95,83.13,'Supadeurali|Balkot|Narpani'],
 ['Gulmi',28.08,83.25,'Resunga|Ruru Kshetra|Bichitra Cave'],
@@ -82,9 +83,9 @@ const provinces = [
 ['Madhesh Province',raw.slice(14,22)],
 ['Bagmati Province',raw.slice(22,35)],
 ['Gandaki Province',raw.slice(35,46)],
-['Lumbini Province',raw.slice(46,58)],
-['Karnali Province',raw.slice(58,68)],
-['Sudurpashchim Province',raw.slice(68,77)]
+['Lumbini Province',raw.slice(46,59)],
+['Karnali Province',raw.slice(59,69)],
+['Sudurpashchim Province',raw.slice(69,78)]
 ]
 export const districts = provinces.flatMap(([province, list]) => list.map(([name, lat, lng, places]) => ({
   name, province, lat, lng,
